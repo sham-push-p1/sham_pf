@@ -160,13 +160,6 @@ export const portfolioData: PortfolioData = {
       githubUrl: 'https://github.com/Zenitsu272/Comyvo',
     },
     {
-      title: 'School Robot Software',
-      description:
-        'Voice-enabled AI robot for a school, answering student questions aloud using a locally hosted LLM.',
-      tech: ['Python', 'Ollama (Qwen)', 'edge TTS'],
-      githubUrl: 'https://github.com/sham-push-p1/VoiceAgent',
-    },
-    {
       title: 'KSP Crime Intelligence Platform',
       description:
         'Scalable backend and hybrid RAG system for a crime records database, with NL-to-query translation, GIS heatmaps, and criminal network graphs.',
